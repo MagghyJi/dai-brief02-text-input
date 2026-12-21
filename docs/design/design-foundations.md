@@ -126,6 +126,14 @@ Each rule, and the question it raises for every new component.
 - **Icon and label rows centre on the cross axis.**
 - **Interactive targets are at least 24×24** (`docs/design/accessibility.md`).
 
+## About the designer
+
+- **Role and experience:** Designer, Builder & AI Maker with hands-on experience building and shipping real web products with AI; first time building a structured design system via CRDs.
+- **Platforms:** Web (Desktop & Mobile responsive).
+- **Starting component:** `Text Input` (`tier: core`, `composition: basic`), to be followed by `Button` and `Checkbox` to unify component consistency across 6 live web products.
+- **Challenge style:** Mixed — direct and brisk on UI and visual decisions; deeper explanations on accessibility (WCAG 2.2 AA / ARIA) and token architecture.
+- **System context:** Shared neo-brutalist sharp-grid (`0px` corners, crisp `1px` borders, high-contrast focus states, always-visible labels) adapted across 6 distinct brand palettes via semantic tokens. Deliberate brand-specific expressions (such as dashed main-CTA borders on `magghyko.com`) are preserved via tokens rather than flattened.
+
 ---
 
 # Part 2 · Working in Figma

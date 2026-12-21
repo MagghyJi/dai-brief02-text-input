@@ -17,7 +17,13 @@ if that differs.
 
 | Term | Means | Also called |
 |---|---|---|
-| *Example (Acme):* Shelf | The horizontal scrolling row of cards on a home screen | `Carousel` in the code |
+| **Mixxatu** | Monthly audio mixing challenge platform (`mixxatu.com`); cobalt blue & pale lime neo-brutalist palette | `mixxatu.com` |
+| **Storetto** | Audio A/B playground to store, share and analyse mixes (`storetto.cc`); matte light-gray hardware palette with dark modals | `storetto.cc` |
+| **Magghyko** | Personal studio & portfolio ("Magghyko Lab", `magghyko.com`); warm dark charcoal & coral-peach palette with intentional dashed main CTA borders | `magghyko.com` |
+| **Mailconfi** | Service for using custom-domain email inside Gmail (`mailconfi.com`); dusty-mauve & muted-teal editorial grid palette | `mailconfi.com` |
+| **Magghy's Mixing Lab** | Audio mixing & mastering studio with interactive client toolkit `/song-prep/` (`magghysmixinglab.com`); dark charcoal with cream, blush, lime & lavender blocks | `magghysmixinglab.com` |
+| **Tarottino** | AI-assisted tarot reading web app (`tarottino.com`); warm off-white paper, dark charcoal & indigo-violet palette | `tarottino.com` |
+| **Sharp grid (`0px`)** | Structural signature shared across all 6 products: `0px` corner radius, exposed `1px` hairline borders, no soft drop shadows or blurred focus glows | Neo-brutalist grid |
 
 # Part 2 · Kit terms
 

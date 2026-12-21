@@ -1,18 +1,18 @@
 ---
 id: text-input
 name: Text Input
-version: 0.2.0
+version: 0.3.0
 format: 2
-lifecycle: backlog
+lifecycle: active
 tier: core
 composition: basic
 category: forms
 status:
   requirements: complete
-  design_specs: not_started
+  design_specs: complete
   implementation: not_started
   docs_guidance: in_progress
-figma:
+figma: https://www.figma.com/design/fmGV2X5uAe6CUeu40G8DP7/CRD-DS-workflow-starter--Copy-?node-id=2010-202
 docs_site:
 related_crds:
   dependency: []
@@ -140,6 +140,16 @@ Multi-brand adaptation across Mixxatu, Storetto, Magghyko, Mailconfi, Magghy's M
 
 | Property | Type | Default | Options | Description |
 |---|---|---|---|---|
+| `Style` | Variant | `Boxed` | `Boxed`, `Underlined` | Visual container style (F1); `Underlined` preserves Magghyko's editorial forms |
+| `State` | Variant | `Default` | `Default`, `Hover`, `Focus`, `Filled`, `Error`, `Success`, `Loading`, `Disabled` | Full interactive and validation state matrix (S1–S8); `status indicator` renders only in `Error`, `Success` and `Loading` (F5) |
+| `Label` | Text | `Email address` | — | Visible field label above `input container` |
+| `Show requirement` | Boolean | `false` | `true`, `false` | Toggles optional `requirement indicator` beside `label` (F4) |
+| `Requirement` | Text | `(Optional)` | — | Consumer-chosen text for `requirement indicator` (required, optional or omitted) |
+| `Show leading icon` | Boolean | `false` | `true`, `false` | Toggles decorative `leading icon` inside `input container` (F3, A1) |
+| `Leading icon` | Instance swap | `icon/mail` | Icons library | Swappable decorative icon when `Show leading icon` is enabled |
+| `Value` | Text | `name@domain.com` | — | Placeholder text in empty states (`Default`, `Hover`, `Disabled`) or entered value in active states |
+| `Show supporting text` | Boolean | `true` | `true`, `false` | Toggles single `supporting text` slot below `input container` (F6) |
+| `Supporting text` | Text | `Used only to send your login link` | — | Helper, error, success or loading message; error replaces helper text (B3) |
 
 ## Design decisions
 
@@ -150,7 +160,7 @@ Multi-brand adaptation across Mixxatu, Storetto, Magghyko, Mailconfi, Magghy's M
 * 2026-12-21: `success` and `loading` states (S7, S8) included so async validation visibly reassures users that the app is working rather than frozen.
 * 2026-12-21: `error` persists while editing until re-validation on blur or submit (B2) so users can read fix instructions while correcting and see clear confirmation when fixed.
 * 2026-12-21: `error` replaces helper text in `supporting text` (B3) to keep sharp-grid layouts compact and avoid vertical jump.
-* 2026-12-21: Colour states use an `input` Component token set, adding a Semantic `success` intent if missing so future components (badges, toasts) can reuse it.
+* 2026-12-21: Colour states bind existing dual-mode Semantic tokens in Figma Starter (where creating new multi-mode Component variables is restricted to one mode) so Light and Dark modes work immediately; the `input` Component token set can be layered on top in CSS or on a paid Figma plan.
 
 ---
 

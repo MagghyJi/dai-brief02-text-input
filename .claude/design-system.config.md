@@ -182,7 +182,7 @@ person, then apply. They never auto-apply and never invent one.
 
 | Key | Value | Notes |
 |---|---|---|
-| `org` | Personal Drafts | A seat that can edit here is needed to write |
+| `org` | Magghy's team | A seat that can edit here is needed to write |
 | `component_library` | CRD DS workflow starter (Copy) (`fmGV2X5uAe6CUeu40G8DP7`) | File name and key |
 | `token_files` | See `design_foundations` § Files | Tiers, keys and modes live with the design facts |
 | `consumers_see_published_only` | Yes | Every token or library change needs `publisher` before anything downstream sees it |

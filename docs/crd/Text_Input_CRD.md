@@ -149,7 +149,7 @@ Multi-brand adaptation across Mixxatu, Storetto, Magghyko, Mailconfi, Magghy's M
 | `Leading icon` | Instance swap | `icon/mail` | Icons library | Swappable decorative icon when `Show leading icon` is enabled |
 | `Value` | Text | `name@domain.com` | — | Placeholder text in empty states (`Default`, `Hover`, `Disabled`) or entered value in active states |
 | `Show supporting text` | Boolean | `true` | `true`, `false` | Toggles single `supporting text` slot below `input container` (F6) |
-| `Supporting text` | Text | `Used only to send your login link` | — | Helper, error, success or loading message; error replaces helper text (B3) |
+| `Supporting text` | Text | `Supporting text` | — | Helper, error, success or loading message; error replaces helper text (B3) |
 
 ## Design decisions
 
